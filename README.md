@@ -526,7 +526,7 @@ shell_command:
 
 ## Changelog
 
-### Unreleased
+### 3.10.3
 **Import uses the full image name** — [#29](https://github.com/johro897/docker-card-extended/issues/29)
 - Import from Portainer now fills `image_version_entity` from Portainer's `image` sensor (the full image name with its tag, for example `ghcr.io/home-assistant/home-assistant:2026.11.2`) instead of the version label, which can be missing or inherited from a base image. The label sensor is only a fallback
 
